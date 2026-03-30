@@ -1,0 +1,1 @@
+genhtml gcov_data/coverage.info --output-directory gcov_data/report/
